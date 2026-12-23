@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terroir Hospitality Group | On-site hospitality training in East Africa</title>
+<meta name="description" content="Wine, coffee, mixology, service and leadership training at your own venue, on your equipment and your menu.">
+<meta property="og:title" content="Terroir Hospitality Group | On-site hospitality training in East Africa">
+<meta property="og:description" content="Wine, coffee, mixology, service and leadership training at your own venue, on your equipment and your menu.">
+<!-- Remove this line when the site is approved and ready for Google -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+<!-- include:header -->
+<main id="home">
+<section class="hero" id="hero">
+<canvas id="stage" role="img" aria-label="A round table carrying a wine glass, an espresso cup, a cocktail, a service bell and an order spike. Drag to turn it."></canvas>
+<div class="say">
+<h1>We train your team where they work</h1>
+<p>World-class hospitality training at your own venue, on your equipment and your menu.</p>
+<a class="btn" href="/contact/">Plan a training</a>
+</div>
+<div class="dial">
+<div class="tabs" id="tabs" role="group" aria-label="Disciplines"></div>
+<p id="tabtext" aria-live="polite"></p>
+</div>
+</section>
+
+<section class="promise">
+<h2>We bring <span class="nb">world-class</span> training to you, so your team delivers <span class="nb">world-class</span> hospitality.</h2>
+<div class="strip">
+<figure class="ph a" data-id="promise-trainer" data-p="team|3:4|Trainer working with the floor team|green"></figure>
+<figure class="ph b" data-id="promise-lodge" data-p="lodge|16:9|Briefing before guests arrive at a safari lodge|brass"></figure>
+<figure class="ph c" data-id="promise-bar" data-p="barista|4:5|Barista practising on the venue's own machine|coffee"></figure>
+</div>
+<div class="cols"><p>Hospitality is often taught in a classroom, on someone else's equipment. We come to you instead. Your people learn on the machine they use every morning, with the wines on your list and the guests you serve.</p><p>Everyone is included, from front-line staff to managers. We measure what each person can do before we start and again when we finish, so you can see what changed.</p></div>
+</section>
+
+<section class="pour" id="pour">
+<div class="in">
+<div class="ptext">
+<h2>Can you pour 150 ml by eye?</h2>
+<p>That is one standard glass, and there are five in a bottle. Hold the button to pour, and let go when you think you are there.</p>
+<div class="row"><button class="btn" id="pbtn">Hold to pour</button><button class="link" id="preset" hidden>Empty the glass</button></div>
+<div id="pout" aria-live="polite"></div>
+</div>
+<svg id="glass" viewBox="0 0 440 620" role="img" aria-label="Wine glass"></svg>
+</div>
+</section>
+
+<section class="menu">
+<div class="card">
+<h2>Four ways to work with us</h2>
+<div id="mlist"></div>
+<p class="also">Also available: one-day specialist masterclasses in any discipline.</p>
+</div>
+<div class="mshots" id="mshots"></div>
+</section>
+
+<section class="method">
+<div class="in">
+<h2>One Terroir standard in every venue</h2>
+<ol id="steps"></ol>
+<div class="sheet" aria-live="polite"><div class="sh"><b id="stitle"></b><span>Sample scores, out of 100</span></div><div id="bars"></div><p id="snote"></p><svg id="stamp" viewBox="0 0 200 200" aria-hidden="true"></svg></div>
+</div>
+</section>
+
+<section class="who">
+<div class="wshots" id="wshots"></div>
+<div class="wlist"><h2>Who we train</h2><div id="wlist"></div></div>
+</section>
+
+<section class="order" id="order">
+<div class="in">
+<div><h2>Write your order</h2><p class="lead">Four quick choices. We use them to suggest a program and prepare for the first conversation.</p>
+<form id="oform"></form></div>
+<div class="rail"><div class="docket" id="docket" aria-live="polite"></div></div>
+</div>
+</section>
+</main>
+<!-- include:footer -->
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,11 +1,11 @@
 // Hero: a turning table in three.js. Click a discipline or drag the table.
 import {$, $$, COL, still} from './lib.js';
-import {DISC} from './data/content.js';
+import {DISC, OPEN} from './data/content.js';
 
 export function startStage(T) {
   const cv = $('#stage'), hero = $('#hero'), tabs = $$('#tabs button');
-  let pick = 0, target = 0, rot = still ? 0 : -2.6, drag = null;
   const N = DISC.length, STEP = Math.PI * 2 / N;
+  let pick = OPEN, target = -OPEN * STEP, rot = target - (still ? 0 : 2.6), drag = null;
   const choose = (i, turn = true) => {
     pick = i;
     tabs.forEach((b, j) => b.setAttribute('aria-pressed', i == j));
@@ -19,7 +19,7 @@ export function startStage(T) {
   try { rd = new T.WebGLRenderer({canvas: cv, antialias: true}); } catch { return; }
   T.ColorManagement.legacyMode = false;
   rd.outputEncoding = T.sRGBEncoding; rd.shadowMap.enabled = true; rd.shadowMap.type = T.PCFSoftShadowMap;
-  const sc = new T.Scene(), cam = new T.PerspectiveCamera(26, 1, .1, 100), bg = new T.Color(DISC[0].c), goalbg = new T.Color();
+  const sc = new T.Scene(), cam = new T.PerspectiveCamera(26, 1, .1, 100), bg = new T.Color(DISC[OPEN].c), goalbg = new T.Color();
   sc.background = bg;
   // a small studio to reflect in the glass and brass
   const env = new T.Scene(); env.background = new T.Color('#3a3432');
@@ -86,5 +86,5 @@ export function startStage(T) {
   const drop = () => { if (!drag) return; drag = null; target = Math.round(rot / STEP) * STEP; if (still) rot = target; if (!run) draw(0); };
   for (const n of ['pointerup', 'pointercancel']) cv.addEventListener(n, drop);
   size(); const ro = new ResizeObserver(size); ro.observe(cv);
-  choose(0); gate();
+  choose(OPEN); gate();
 }

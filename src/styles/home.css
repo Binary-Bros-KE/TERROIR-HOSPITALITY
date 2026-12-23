@@ -1,4 +1,4 @@
-.hero{position:relative;background:var(--wine);color:#fff;height:max(640px,min(calc(100dvh - 80px),940px));overflow:hidden;transition:background .7s,color .5s}
+.hero{position:relative;background:var(--brass);color:var(--ink);height:max(640px,min(calc(100dvh - 80px),940px));overflow:hidden;transition:background .7s,color .5s}
 #stage{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
 #stage:active{cursor:grabbing}
 .hero .say{position:relative;z-index:2;padding:clamp(48px,8vh,96px) var(--pad) 0;max-width:min(760px,54vw);pointer-events:none}

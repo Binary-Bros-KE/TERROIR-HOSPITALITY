@@ -1,5 +1,5 @@
 import {$, $$, COL, still} from './lib.js';
-import {DISC, PROG} from './data/content.js';
+import {DISC, PROG, OPEN} from './data/content.js';
 
 const STEPS = [
   ['Assess', 'We observe the team in action and score skills and service.', [38, 46, 41, 57, 44], 'Baseline', 'Where the team stands before any training.'],
@@ -19,8 +19,8 @@ const WHO = [
 const press = (list, b) => list.forEach(o => o.setAttribute('aria-pressed', o === b));
 
 export function buildHome() {
-  $('#tabs').innerHTML = DISC.map((d, i) => `<button aria-pressed="${!i}">${d.n}</button>`).join('');
-  $('#tabtext').textContent = DISC[0].x;
+  $('#tabs').innerHTML = DISC.map((d, i) => `<button aria-pressed="${i == OPEN}">${d.n}</button>`).join('');
+  $('#tabtext').textContent = DISC[OPEN].x;
   $('#mlist').innerHTML = PROG.map((p, i) => `<button aria-pressed="${!i}"><span class="n"><span>${p.n}</span><i>${p.w}</i></span><span class="d">${p.x}</span></button>`).join('');
   $('#mshots').innerHTML = PROG.map((p, i) => `<figure class="ph${i ? '' : ' on'}" data-id="program-${i + 1}" data-p="${p.p}"></figure>`).join('');
   $('#wlist').innerHTML = WHO.map((w, i) => `<button aria-pressed="${i == 1}">${w[0]}<span><i>${w[1]}</i></span></button>`).join('');

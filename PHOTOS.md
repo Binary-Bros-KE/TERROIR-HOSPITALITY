@@ -1,7 +1,7 @@
 # Photo slots
 
 Name the photo after its slot and save it in `src/photos/`, for example `src/photos/promise-lodge.jpg`.
-JPG, PNG or WebP, ideally under 400 KB. The illustration and its label disappear on their own.
+JPG, PNG, WebP or AVIF, ideally under 400 KB. The illustration and its label disappear on their own.
 
 | File name | Page | Shape | Size to aim for | Shot |
 |---|---|---|---|---|

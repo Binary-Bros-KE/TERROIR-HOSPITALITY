@@ -3,7 +3,7 @@
 import {$$} from './lib.js';
 import {scene} from './scenes.js';
 
-const files = import.meta.glob('./photos/*.{jpg,jpeg,png,webp}', {eager: true, query: '?url', import: 'default'});
+const files = import.meta.glob('./photos/*.{jpg,jpeg,png,webp,avif}', {eager: true, query: '?url', import: 'default'});
 const PHOTOS = Object.fromEntries(Object.entries(files).map(([p, url]) => [p.split('/').pop().replace(/\.\w+$/, ''), url]));
 
 export function fillPhotos(root = document) {

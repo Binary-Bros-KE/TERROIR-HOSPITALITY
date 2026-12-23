@@ -44,6 +44,11 @@
 #mlist .d{display:block;color:#CFE0DA;max-width:46ch;margin-top:4px}
 #mlist button[aria-pressed=true] .n{color:var(--brass)}
 #mlist button:hover .n{color:var(--brass)}
+#mlist{counter-reset:m}
+#mlist button{position:relative;padding-left:clamp(66px,6.6vw,108px)}
+#mlist button+button{border-top:1px solid #2F5C51}
+#mlist button::before{counter-increment:m;content:counter(m,decimal-leading-zero);position:absolute;left:0;top:14px;font:400 clamp(44px,4.4vw,70px)/1 var(--serif);color:#467A6C;transition:color .2s}
+#mlist button[aria-pressed=true]::before,#mlist button:hover::before{color:var(--brass)}
 .menu .also{margin-top:22px;color:#CFE0DA}
 .mshots,.wshots{position:relative;min-height:380px}
 .mshots .ph,.wshots .ph{position:absolute;inset:0;opacity:0;transition:opacity .45s}
@@ -79,13 +84,17 @@
 .who .wshots{min-height:min(80vh,720px)}
 .wlist{background:var(--orange);color:#fff;padding:clamp(48px,6vw,96px) var(--pad) clamp(48px,6vw,96px) clamp(26px,4vw,64px);align-self:stretch;display:flex;flex-direction:column;justify-content:center}
 .wlist h2{margin-bottom:26px}
-#wlist button{display:block;width:100%;text-align:left;border:0;background:none;padding:11px 0;font:400 clamp(20px,1.85vw,28px)/1.2 var(--serif);min-height:52px}
+#wlist button{display:block;position:relative;width:100%;text-align:left;border:0;background:none;padding:13px 0 13px clamp(44px,3.6vw,58px);font:400 clamp(20px,1.85vw,28px)/1.2 var(--serif);min-height:52px}
 #wlist button span{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s;font:400 17px/1.5 "Hanken Grotesk Variable",Arial,sans-serif;letter-spacing:0}
 #wlist button span i{overflow:hidden;font-style:normal;max-width:40ch}
 #wlist button[aria-pressed=true] span{grid-template-rows:1fr}
 #wlist button[aria-pressed=true] i{padding-top:6px}
 #wlist button[aria-pressed=false]{opacity:.86}
 #wlist button:hover{opacity:1;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+#wlist{counter-reset:w}
+#wlist button+button{border-top:1px solid #E48466}
+#wlist button::before{counter-increment:w;content:counter(w,decimal-leading-zero);position:absolute;left:0;top:13px;color:#F6B7A2}
+#wlist button[aria-pressed=true]::before{color:#fff}
 @media(max-width:860px){.who{grid-template-columns:minmax(0,1fr)}.who .wshots{min-height:0;aspect-ratio:4/3}.wlist{padding-left:var(--pad)}}
 
 .order .in{padding:clamp(64px,8vw,130px) var(--pad);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px clamp(36px,6vw,110px);align-items:start}

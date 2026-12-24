@@ -15,3 +15,36 @@ export const PROG = [
   {n: 'Supervisor and Manager Program', w: 'For leaders', x: 'Leaders who coach their teams, control costs and keep standards high.', p: 'team|4:5|Supervisors in a coaching session|green', d: [['Suits', 'New supervisors, and managers who came up from the floor'], ['When', 'Alongside normal shifts'], ['Covers', 'Coaching, shift management, cost control, scheduling and reviews'], ['You finish with', 'Leaders who can hold the standard without us']]},
   {n: 'Monthly Training Retainer', w: 'Every month', x: 'Regular visits to train new staff and refresh existing teams.', p: 'tray|4:5|Monthly refresher with the service team|brass', d: [['Suits', 'Venues with regular new starters, and groups with several sites'], ['When', 'A planned visit each month'], ['Covers', 'Whatever the last scores say needs work'], ['You finish with', 'A standard that survives staff turnover']]},
 ];
+// The photo library: file in src/photos, gallery filter, size, caption (also the alt text)
+export const TAGS = [['wine', 'Wine'], ['coffee', 'Coffee'], ['mixology', 'Mixology'], ['service', 'Service']];
+export const GALLERY = [
+  ['service-team-bar', 'service', 1600, 841, 'Service trainees ready for a session behind the bar'],
+  ['sparkling-on-ice', 'wine', 1200, 1600, 'Sparkling wines on ice before a tasting'],
+  ['coffee-cupping', 'coffee', 1600, 1200, 'A coffee cupping with a mixed group'],
+  ['wine-pour', 'wine', 1392, 928, 'Pouring a tasting measure'],
+  ['hotel-cafe-team', 'coffee', 1600, 1200, 'Coffee training with a hotel café team'],
+  ['zero-proof-drinks', 'mixology', 1600, 1200, 'Zero-proof drinks from a mixology session'],
+  ['coffee-origins-hall', 'coffee', 1200, 1600, 'Teaching coffee origins in a lodge hall'],
+  ['wine-toast', 'wine', 1392, 928, 'A toast to close a wine tasting'],
+  ['barista-class', 'coffee', 1526, 815, 'A barista class with their trainers'],
+  ['bar-session-night', 'mixology', 1600, 1200, 'A bar session at a rooftop restaurant'],
+  ['sparkling-talk', 'wine', 1120, 1400, 'Talking a group through a sparkling wine'],
+  ['manager-briefing', 'service', 1600, 1200, 'Briefing managers before the training starts'],
+  ['coffee-meeting-room', 'coffee', 1600, 1200, 'Brewing for a coffee session in a hotel meeting room'],
+  ['wine-presenting', 'wine', 1392, 928, 'Presenting a white wine to the table'],
+  ['barista-class-table', 'service', 1280, 604, 'Table set-up practice with the barista class'],
+  ['wine-seminar', 'wine', 1066, 1600, 'Nosing a red at a hotel wine seminar'],
+  ['hotel-cafe-siphon', 'coffee', 1600, 1200, 'The café team with their siphon brewer'],
+  ['tasting-laughter', 'wine', 1392, 928, 'Laughter during a tasting session'],
+  ['wine-showcase-group', 'wine', 1368, 912, 'Trainees at a South African wine showcase'],
+  ['coffee-brew-chart', 'coffee', 1600, 1200, 'Comparing brews against the chart'],
+  ['wine-toast-close', 'wine', 1392, 928, 'Glasses up at the end of the evening'],
+];
+// Short loops in src/media, each with a poster frame of the same name
+export const FILMS = [
+  ['coffee-session', 'A coffee session in a hotel meeting room', true],
+  ['hero-tasting', 'Trainees at a wine tasting'],
+  ['hero-sparkling', 'Sparkling wines on ice'],
+  ['hero-glasses', 'Glasses set for a tasting'],
+  ['serve-flight', 'Serving a flight of whites'],
+];

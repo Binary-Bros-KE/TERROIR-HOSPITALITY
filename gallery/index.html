@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery | Terroir Hospitality Group</title>
+<meta name="description" content="Photos and short films from Terroir tastings, coffee sessions, bar training and service practice.">
+<meta property="og:title" content="Gallery | Terroir Hospitality Group">
+<meta property="og:description" content="Photos and short films from Terroir tastings, coffee sessions, bar training and service practice.">
+<!-- Remove this line when the site is approved and ready for Google -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+<!-- include:header -->
+<main id="gallery">
+<section class="phead" style="--c:#5B3526;--t:#fff"><h1>Our work, in the room</h1><p>Tastings, cupping tables, bar shifts and service practice, from recent trainings.</p></section>
+<section class="gal">
+<div class="chips" id="gtags" role="group" aria-label="Show photos of"></div>
+<div class="grid" id="ggrid"></div>
+</section>
+<section class="reel">
+<div class="rhead"><h2>On film</h2><p class="lead">Short clips from recent sessions. They play without sound.</p></div>
+<div class="rgrid" id="rgrid"></div>
+</section>
+<dialog id="lb" aria-label="Photo viewer"><figure><img alt=""><figcaption></figcaption></figure><div class="lbar"><button type="button" class="link" data-go="-1">Previous</button><span id="lbn"></span><button type="button" class="link" data-go="1">Next</button><button type="button" class="btn" id="lbx">Close</button></div></dialog>
+</main>
+<!-- include:footer -->
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

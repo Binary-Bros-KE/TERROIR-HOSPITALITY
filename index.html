@@ -15,12 +15,22 @@
 <body>
 <!-- include:header -->
 <main id="home">
-<section class="hero" id="hero">
+<section class="film" id="film">
+<div class="reels" aria-hidden="true"><video data-v="hero-tasting" data-loop muted loop playsinline></video><video data-v="hero-sparkling" data-loop muted loop playsinline></video><video data-v="hero-glasses" data-loop muted loop playsinline></video></div>
+<div class="over">
+<p class="kick">On-site hospitality training in East Africa</p>
+<h1>We train your team where they work</h1>
+<p class="sub">World-class hospitality training at your own venue, on your equipment and your menu.</p>
+<div class="row"><a class="btn" href="/contact/">Plan a training</a><a class="btn ghost" href="/gallery/">See our work</a></div>
+</div>
+<button class="pause" data-pause type="button">Pause</button>
+</section>
+
+<section class="turn" id="turn">
 <canvas id="stage" role="img" aria-label="A round table carrying a wine glass, an espresso cup, a cocktail, a service bell and an order spike. Drag to turn it."></canvas>
 <div class="say">
-<h1>We train your team where they work</h1>
-<p>World-class hospitality training at your own venue, on your equipment and your menu.</p>
-<a class="btn" href="/contact/">Plan a training</a>
+<h2>Five disciplines, one table</h2>
+<p>Turn the table, or pick a discipline, to see what we teach.</p>
 </div>
 <div class="dial">
 <div class="tabs" id="tabs" role="group" aria-label="Disciplines"></div>
@@ -70,6 +80,16 @@
 <section class="who">
 <div class="wshots" id="wshots"></div>
 <div class="wlist"><h2>Who we train</h2><div id="wlist"></div></div>
+</section>
+
+<section class="moments">
+<div class="mhead"><h2>Inside a Terroir session</h2><p class="lead">Tastings, cupping tables and bar shifts from recent trainings.</p><a class="btn" href="/gallery/">See the gallery</a></div>
+<div class="mgrid">
+<figure class="mv"><video data-v="coffee-session" data-loop muted loop playsinline aria-label="A coffee session in a hotel meeting room"></video><button class="pause" data-pause type="button">Pause</button></figure>
+<figure class="ph t" data-id="moment-1" data-p="glasses|3:4|Sparkling wines on ice|wine"></figure>
+<figure class="ph" data-id="moment-2" data-p="glasses|4:3|Laughter during a tasting|wine"></figure>
+<figure class="ph" data-id="moment-3" data-p="glasses|4:3|Glasses up at the end of the evening|wine"></figure>
+</div>
 </section>
 
 <section class="order" id="order">

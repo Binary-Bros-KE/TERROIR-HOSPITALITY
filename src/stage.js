@@ -3,7 +3,7 @@ import {$, $$, COL, still} from './lib.js';
 import {DISC, OPEN} from './data/content.js';
 
 export function startStage(T) {
-  const cv = $('#stage'), hero = $('#hero'), tabs = $$('#tabs button');
+  const cv = $('#stage'), hero = $('#turn'), tabs = $$('#tabs button');
   const N = DISC.length, STEP = Math.PI * 2 / N;
   let pick = OPEN, target = -OPEN * STEP, rot = target - (still ? 0 : 2.6), drag = null;
   const choose = (i, turn = true) => {

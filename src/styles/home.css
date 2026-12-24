@@ -11,9 +11,7 @@
 .film .btn:hover{background:var(--brass);border-color:var(--brass)}
 .film .btn.ghost{background:none;color:#fff}
 .film .btn.ghost:hover{background:#fff;color:var(--ink)}
-.pause{position:absolute;z-index:3;right:var(--pad);bottom:clamp(48px,8vh,96px);min-height:44px;padding:0 18px;border:2px solid #fff;border-radius:22px;background:#000;color:#fff;font-weight:600}
-.pause:hover{background:#fff;color:#000}
-@media(max-width:860px){.film{height:max(560px,calc(100svh - 70px))}.reels{grid-template-columns:repeat(2,minmax(0,1fr))}.reels video:last-child{display:none}.pause{top:18px;bottom:auto}}
+@media(max-width:860px){.film{height:max(560px,calc(100svh - 70px))}.reels{grid-template-columns:repeat(2,minmax(0,1fr))}.reels video:last-child{display:none}}
 @media(max-width:560px){.reels{grid-template-columns:minmax(0,1fr)}.reels video:first-child{display:none}}
 
 .turn{position:relative;background:var(--brass);color:var(--ink);height:max(600px,min(calc(100dvh - 80px),860px));overflow:hidden;transition:background .7s,color .5s}
@@ -119,7 +117,6 @@
 .mgrid>*{margin:0}
 .mv{grid-column:1/3;grid-row:1/3;position:relative;background:#17120F;overflow:hidden}
 .mv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block}
-.mv .pause{right:14px;bottom:14px}
 .mgrid .t{grid-row:1/3}
 @media(max-width:860px){.mhead{grid-template-columns:minmax(0,1fr)}.mhead .btn{justify-self:start}.mgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:44vw}.mv{grid-column:1/-1;grid-row:auto}}
 
